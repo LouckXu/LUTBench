@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">LUTBench</title>
+  <desc id="desc">Benchmarking Text-Driven Photographic Look Transfer. 91 looks, 5,000 photographs, 455,000 image pairs, 16 methods.</desc>
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FCF4F2"/><stop offset=".45" stop-color="#F9F9EF"/><stop offset="1" stop-color="#EEF3F9"/></linearGradient>
+    <linearGradient id="spectrum"><stop stop-color="#A85F65"/><stop offset=".15" stop-color="#B17B45"/><stop offset=".3" stop-color="#9A8637"/><stop offset=".45" stop-color="#6F8B58"/><stop offset=".6" stop-color="#508D8C"/><stop offset=".75" stop-color="#5E7DA6"/><stop offset="1" stop-color="#986EA0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="330" rx="20" fill="url(#wash)"/>
+  <rect x="0" y="0" width="1200" height="6" rx="3" fill="url(#spectrum)"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="600" y="95" font-size="66" font-weight="700" letter-spacing="-2" fill="url(#spectrum)">LUTBench</text>
+    <text x="600" y="143" font-size="27" font-weight="600" fill="#29414C">Benchmarking Text-Driven Photographic Look Transfer</text>
+    <text x="600" y="179" font-size="19" fill="#647783">One described look. Reproducible targets across photographs.</text>
+    <path d="M80 213H1120" stroke="#DCE2E3"/>
+    <g font-size="29" font-weight="700"><text x="210" y="262" fill="#A85F65">91</text><text x="470" y="262" fill="#6F8B58">5,000</text><text x="730" y="262" fill="#508D8C">455,000</text><text x="990" y="262" fill="#8173A5">16</text></g>
+    <g font-size="15" fill="#526775" letter-spacing="1"><text x="210" y="291">PHOTOGRAPHIC LOOKS</text><text x="470" y="291">PHOTOGRAPHS</text><text x="730" y="291">INPUT–TARGET PAIRS</text><text x="990" y="291">EVALUATED METHODS</text></g>
+  </g>
+</svg>
