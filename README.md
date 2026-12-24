@@ -14,14 +14,14 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2611.23113"><img src="https://img.shields.io/badge/arXiv-2611.23113-A85F65?style=flat-square" alt="arXiv paper"></a>
   <a href="https://arxiv.org/pdf/2611.23113"><img src="https://img.shields.io/badge/Read-Paper-508D8C?style=flat-square" alt="Read the paper PDF"></a>
-  <a href="#release"><img src="https://img.shields.io/badge/Code-Release%20upon%20review-8173A5?style=flat-square" alt="Code release upon review"></a>
+  <a href="https://github.com/LouckXu/LUTBench/releases/download/data-v1.0/LUTBench-Data-v1.0.zip"><img src="https://img.shields.io/badge/Dataset-91%20LUTs-6F8B58?style=flat-square" alt="Download LUTBench data with all 91 LUTs"></a>
 </p>
 
 <p align="center">
   <a href="#overview">Overview</a> &nbsp; / &nbsp;
+  <a href="#dataset">Dataset</a> &nbsp; / &nbsp;
   <a href="#benchmark">Benchmark</a> &nbsp; / &nbsp;
   <a href="#findings">Findings</a> &nbsp; / &nbsp;
-  <a href="#release">Release</a> &nbsp; / &nbsp;
   <a href="#citation">Citation</a>
 </p>
 
@@ -34,6 +34,22 @@
 **How faithfully does an editing method reproduce a requested photographic look?** LUTBench connects text descriptions, explicit color transformations, and reproducible target images so that methods can be compared under a shared protocol.
 
 Each look is defined by a **3D LUT and a canonical input conversion**. Applying that transformation to each photograph produces its target image. One measurement-based description specifies the look across photographs, allowing evaluation of both the requested color changes and their reproduction in the output.
+
+## Dataset
+
+**[Download LUTBench data v1.0 (ZIP)](https://github.com/LouckXu/LUTBench/releases/download/data-v1.0/LUTBench-Data-v1.0.zip)** &nbsp; · &nbsp; [Input conversion guide](data/README.md) &nbsp; · &nbsp; [MIT-Adobe FiveK photographs](https://data.csail.mit.edu/graphics/fivek/)
+
+Download **LUTBench-Data-v1.0.zip** from the [release page](https://github.com/LouckXu/LUTBench/releases/tag/data-v1.0) for the complete LUT collection and its metadata. Obtain the FiveK photographs separately from MIT.
+
+| Resource | Contents |
+| :--- | :--- |
+| `data/luts/` in the ZIP | 91 `.cube` files, indexed from `S001` to `S091` |
+| [Look descriptions](data/descriptions.json) | The English prompt for each look ID |
+| [Input conversions](data/input_conversions.json) | Canonical curve, RGB primaries, exposure, output encoding, and alternatives for sensitivity analysis |
+| [Look splits](splits/looks.json) | 72 training, 9 validation, and 10 test looks, with 42 groups and five cross-validation runs |
+| [Photograph splits](splits/photographs.json) | 4,000 training, 500 validation, and 500 test photograph IDs |
+
+**Start with `S007`** to apply a LUT directly to an sRGB photograph. For log-input looks such as `S008`, first apply the [specified input conversion](data/README.md#applying-a-look). Use the **look ID** to match the description, conversion, and LUT.
 
 ## Benchmark
 
@@ -69,13 +85,9 @@ The same held-out look and description are applied to three photographs. Each bl
 
 </details>
 
-## Release
-
-**Code release upon review.**
-
-This repository currently presents the paper and visual overview. Release updates will be posted here.
-
 ## Citation
+
+Please cite LUTBench when using the benchmark. If you use the photographs, please also follow the [FiveK citation instructions](https://data.csail.mit.edu/graphics/fivek/). Third-party LUTs and photographs remain subject to their original terms.
 
 ```bibtex
 @misc{xu2026lutbench,

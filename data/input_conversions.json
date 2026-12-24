@@ -1,0 +1,2828 @@
+{
+  "S001": {
+    "file": "data/luts/S001.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S002": {
+    "file": "data/luts/S002.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S003": {
+    "file": "data/luts/S003.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S004": {
+    "file": "data/luts/S004.cube",
+    "grid_size": 65,
+    "canonical": {
+      "family": "applelog",
+      "ev": 0,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "applelog",
+          "ev": -0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S005": {
+    "file": "data/luts/S005.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "applelog",
+      "ev": 0,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "applelog",
+          "ev": -0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S006": {
+    "file": "data/luts/S006.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S007": {
+    "file": "data/luts/S007.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S008": {
+    "file": "data/luts/S008.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S009": {
+    "file": "data/luts/S009.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S010": {
+    "file": "data/luts/S010.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S011": {
+    "file": "data/luts/S011.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S012": {
+    "file": "data/luts/S012.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog3",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog3",
+          "ev": 1.5,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S013": {
+    "file": "data/luts/S013.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.0,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.25,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.75,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S014": {
+    "file": "data/luts/S014.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S015": {
+    "file": "data/luts/S015.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "applelog",
+      "ev": 0,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "applelog",
+          "ev": -0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S016": {
+    "file": "data/luts/S016.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S017": {
+    "file": "data/luts/S017.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S018": {
+    "file": "data/luts/S018.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S019": {
+    "file": "data/luts/S019.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.0,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.25,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.75,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S020": {
+    "file": "data/luts/S020.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "flog",
+      "ev": 1,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "flog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "flog",
+          "ev": 1.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "flog",
+          "ev": 1,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S021": {
+    "file": "data/luts/S021.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "applelog",
+      "ev": 0,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "applelog",
+          "ev": -0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S022": {
+    "file": "data/luts/S022.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S023": {
+    "file": "data/luts/S023.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.0,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.25,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.75,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S024": {
+    "file": "data/luts/S024.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "applelog",
+      "ev": 0,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "applelog",
+          "ev": -0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S025": {
+    "file": "data/luts/S025.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S026": {
+    "file": "data/luts/S026.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S027": {
+    "file": "data/luts/S027.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S028": {
+    "file": "data/luts/S028.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S029": {
+    "file": "data/luts/S029.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "applelog",
+      "ev": 0,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "applelog",
+          "ev": -0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S030": {
+    "file": "data/luts/S030.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S031": {
+    "file": "data/luts/S031.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S032": {
+    "file": "data/luts/S032.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S033": {
+    "file": "data/luts/S033.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S034": {
+    "file": "data/luts/S034.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S035": {
+    "file": "data/luts/S035.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S036": {
+    "file": "data/luts/S036.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S037": {
+    "file": "data/luts/S037.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog3",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog3",
+          "ev": 1.5,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S038": {
+    "file": "data/luts/S038.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "applelog",
+      "ev": 0,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "applelog",
+          "ev": -0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S039": {
+    "file": "data/luts/S039.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog3",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog3",
+          "ev": 1.5,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S040": {
+    "file": "data/luts/S040.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S041": {
+    "file": "data/luts/S041.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog3",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog3",
+          "ev": 1.5,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S042": {
+    "file": "data/luts/S042.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S043": {
+    "file": "data/luts/S043.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S044": {
+    "file": "data/luts/S044.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "applelog",
+      "ev": 0,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "applelog",
+          "ev": -0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S045": {
+    "file": "data/luts/S045.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S046": {
+    "file": "data/luts/S046.cube",
+    "grid_size": 65,
+    "canonical": {
+      "family": "clog3",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog3",
+          "ev": 1.5,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S047": {
+    "file": "data/luts/S047.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S048": {
+    "file": "data/luts/S048.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S049": {
+    "file": "data/luts/S049.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "applelog",
+      "ev": 0,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "applelog",
+          "ev": -0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S050": {
+    "file": "data/luts/S050.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S051": {
+    "file": "data/luts/S051.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S052": {
+    "file": "data/luts/S052.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "vlog",
+      "ev": 1,
+      "primaries": "V-Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "vlog",
+          "ev": 0.5,
+          "primaries": "V-Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "vlog",
+          "ev": 1.5,
+          "primaries": "V-Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "vlog",
+          "ev": 1,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S053": {
+    "file": "data/luts/S053.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.0,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.25,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.75,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S054": {
+    "file": "data/luts/S054.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "applelog",
+      "ev": 0,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "applelog",
+          "ev": -0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_04",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S055": {
+    "file": "data/luts/S055.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S056": {
+    "file": "data/luts/S056.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S057": {
+    "file": "data/luts/S057.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S058": {
+    "file": "data/luts/S058.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S059": {
+    "file": "data/luts/S059.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog3",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog3",
+          "ev": 1.5,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S060": {
+    "file": "data/luts/S060.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S061": {
+    "file": "data/luts/S061.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.0,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.25,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.75,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S062": {
+    "file": "data/luts/S062.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S063": {
+    "file": "data/luts/S063.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S064": {
+    "file": "data/luts/S064.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.0,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.25,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.75,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_04",
+        "conversion": {
+          "family": "clog3",
+          "ev": 1.5,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S065": {
+    "file": "data/luts/S065.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "applelog",
+      "ev": 0,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "applelog",
+          "ev": -0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S066": {
+    "file": "data/luts/S066.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S067": {
+    "file": "data/luts/S067.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S068": {
+    "file": "data/luts/S068.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.0,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.25,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.75,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S069": {
+    "file": "data/luts/S069.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S070": {
+    "file": "data/luts/S070.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S071": {
+    "file": "data/luts/S071.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S072": {
+    "file": "data/luts/S072.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S073": {
+    "file": "data/luts/S073.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "vlog",
+      "ev": 1,
+      "primaries": "V-Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "vlog",
+          "ev": 0.5,
+          "primaries": "V-Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "vlog",
+          "ev": 1.5,
+          "primaries": "V-Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "vlog",
+          "ev": 1,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S074": {
+    "file": "data/luts/S074.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S075": {
+    "file": "data/luts/S075.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.0,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.25,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.75,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S076": {
+    "file": "data/luts/S076.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog3",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog3",
+          "ev": 1.5,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S077": {
+    "file": "data/luts/S077.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.0,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.25,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "clog",
+          "ev": 1.75,
+          "primaries": "Cinema Gamut",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S078": {
+    "file": "data/luts/S078.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S079": {
+    "file": "data/luts/S079.cube",
+    "grid_size": 65,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S080": {
+    "file": "data/luts/S080.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S081": {
+    "file": "data/luts/S081.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S082": {
+    "file": "data/luts/S082.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog3",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog3",
+          "ev": 1.5,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S083": {
+    "file": "data/luts/S083.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S084": {
+    "file": "data/luts/S084.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S085": {
+    "file": "data/luts/S085.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S086": {
+    "file": "data/luts/S086.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "applelog",
+      "ev": 0,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "applelog",
+          "ev": -0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S087": {
+    "file": "data/luts/S087.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "slog3",
+      "ev": 1.75,
+      "primaries": "S-Gamut3.Cine",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.5,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "slog3",
+          "ev": 2.0,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S088": {
+    "file": "data/luts/S088.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "srgb",
+      "ev": 0,
+      "primaries": "sRGB",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "bt1886"
+        }
+      }
+    ]
+  },
+  "S089": {
+    "file": "data/luts/S089.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "applelog",
+      "ev": 0,
+      "primaries": "ITU-R BT.2020",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "applelog",
+          "ev": -0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0.5,
+          "primaries": "ITU-R BT.2020",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "applelog",
+          "ev": 0,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_04",
+        "conversion": {
+          "family": "slog3",
+          "ev": 1.75,
+          "primaries": "S-Gamut3.Cine",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S090": {
+    "file": "data/luts/S090.cube",
+    "grid_size": 65,
+    "canonical": {
+      "family": "vlog",
+      "ev": 1,
+      "primaries": "V-Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "vlog",
+          "ev": 0.5,
+          "primaries": "V-Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_02",
+        "conversion": {
+          "family": "vlog",
+          "ev": 1.5,
+          "primaries": "V-Gamut",
+          "output_encoding": "srgb"
+        }
+      },
+      {
+        "id": "alternative_03",
+        "conversion": {
+          "family": "vlog",
+          "ev": 1,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  },
+  "S091": {
+    "file": "data/luts/S091.cube",
+    "grid_size": 33,
+    "canonical": {
+      "family": "clog3",
+      "ev": 1.5,
+      "primaries": "Cinema Gamut",
+      "output_encoding": "srgb"
+    },
+    "alternatives": [
+      {
+        "id": "alternative_01",
+        "conversion": {
+          "family": "clog3",
+          "ev": 1.5,
+          "primaries": "sRGB",
+          "output_encoding": "srgb"
+        }
+      }
+    ]
+  }
+}
